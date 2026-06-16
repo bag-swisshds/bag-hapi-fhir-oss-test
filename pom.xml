@@ -1057,7 +1057,7 @@
 		<jaxb_runtime_version>4.0.4</jaxb_runtime_version>
 		<jena_version>5.5.0</jena_version>
 		<jersey_version>3.1.11</jersey_version>
-		<jetty_version>12.0.32</jetty_version>
+		<jetty_version>12.0.33</jetty_version>
 		<jsr305_version>3.0.2</jsr305_version>
 		<junit_version>5.11.4</junit_version>
 		<flexmark_version>0.64.8</flexmark_version>
@@ -1072,7 +1072,7 @@
 		<hibernate_validator_version>8.0.0.Final</hibernate_validator_version>
 		<httpcore_version>4.4.16</httpcore_version>
 		<httpclient_version>4.5.14</httpclient_version>
-		<jackson_version>2.20.0</jackson_version>
+		<jackson_version>2.21.1</jackson_version>
 		<jackson_databind_version>2.20.0</jackson_databind_version>
 		<jackson_annotations_version>2.20</jackson_annotations_version>
 		<httpclient5_version>5.4.3</httpclient5_version>
@@ -1087,7 +1087,7 @@
 		-->
 		<otel_instrumentation.version>2.10.0</otel_instrumentation.version>
 		<otel_agent_for_testing.version>${otel_instrumentation.version}-alpha</otel_agent_for_testing.version>
-		<poi_version>4.1.2</poi_version>
+		<poi_version>5.4.0</poi_version>
 		<poi_ooxml_schemas_version>1.4</poi_ooxml_schemas_version>
 		<resteasy_version>6.2.10.Final</resteasy_version>
 		<ph_schematron_version>7.1.2</ph_schematron_version>
@@ -1824,7 +1824,7 @@
 			<dependency>
 				<groupId>org.codehaus.plexus</groupId>
 				<artifactId>plexus-utils</artifactId>
-				<version>3.1.0</version>
+				<version>3.6.1</version>
 			</dependency>
 			<dependency>
 				<groupId>com.fasterxml.woodstox</groupId>
@@ -2078,7 +2078,7 @@
 			<dependency>
 				<groupId>org.elasticsearch</groupId>
 				<artifactId>elasticsearch</artifactId>
-				<version>8.9.2</version>
+				<version>8.19.8</version>
 			</dependency>
 			<dependency>
 				<groupId>org.hibernate.search</groupId>
@@ -2419,7 +2419,7 @@
 			<dependency>
 				<groupId>org.assertj</groupId>
 				<artifactId>assertj-core</artifactId>
-				<version>3.22.0</version>
+				<version>3.27.7</version>
 			</dependency>
 			<dependency>
 				<groupId>org.assertj</groupId>
