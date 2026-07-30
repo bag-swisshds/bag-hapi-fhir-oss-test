@@ -1105,7 +1105,7 @@
 		<spring_boot_version>3.4.11</spring_boot_version>
 		<!-- Pinned here for CVE: CVE-2026-24734 -->
 		<tomcat_embed_core_version>10.1.52</tomcat_embed_core_version>
-		<spring_retry_version>2.0.10</spring_retry_version>
+		<spring_retry_version>2.0.13</spring_retry_version>
 		<json_path_version>2.9.0</json_path_version>
 		<jboss_logging_version>3.6.1.Final</jboss_logging_version>
 		<stax2_api_version>3.1.4</stax2_api_version>
